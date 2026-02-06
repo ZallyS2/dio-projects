@@ -33,6 +33,12 @@ Sistema para gerenciamento de Curso e Alunos.
 
 ---
 
+## 🔗 Links para os projetos
+- <a href="https://github.com/ZallyS2/minimal-api">Minimal API</a>
+- <a href="https://github.com/ZallyS2/poo-desafio--dio">POO</a>
+- <a href="https://github.com/ZallyS2/desafio-dio-hotel">Hotel</a>
+- <a href="https://github.com/ZallyS2/estacionamento-desafio">Estacionamento</a>
+
 ## 💜 Projeto feito por Zally
 
 <img align="right" alt="zallih" width="150" src="https://github.com/zallih/Images/blob/main/zally.png?raw=true">
